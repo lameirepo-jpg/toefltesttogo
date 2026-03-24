@@ -1,0 +1,60 @@
+{
+  "emailSamples": [
+    {
+      "promptId": 1,
+      "style": "semi-formal",
+      "response": "Dear Housing Office,\n\nI am writing to inquire about campus housing availability for the upcoming semester.\n\nCould you please let me know if there are any rooms available? I would also like to know about the monthly costs and what payment options are offered. Additionally, I would appreciate information about the application deadline so I can submit my materials on time.\n\nThank you for your assistance. I look forward to hearing from you soon.\n\nBest regards,\n[Your Name]",
+      "score": "High",
+      "strengths": [
+        "Clear and appropriate greeting",
+        "States purpose immediately",
+        "All three bullet points addressed clearly",
+        "Polite and professional tone throughout",
+        "Appropriate closing"
+      ]
+    },
+    {
+      "promptId": 2,
+      "style": "formal",
+      "response": "Dear Hiring Manager,\n\nThank you for inviting me to interview for the position. I am writing to confirm my availability for the proposed date and time.\n\nI would like to inquire about the format of the interview. Will it be conducted in person or online? If it is in person, could you please provide information about parking facilities? If it is online, I would appreciate receiving the virtual meeting link in advance.\n\nI look forward to speaking with you.\n\nSincerely,\n[Your Name]",
+      "score": "High",
+      "strengths": [
+        "Formal tone maintained throughout",
+        "No contractions used",
+        "All points addressed systematically",
+        "Professional structure",
+        "Appropriate formal closing"
+      ]
+    }
+  ],
+  "discussionSamples": [
+    {
+      "promptId": 1,
+      "response": "I believe that technology has both simplified and complicated our lives, but overall, the benefits outweigh the drawbacks. While I understand both students' perspectives, I think the key is how we choose to use technology.\n\nFor example, technology has simplified tasks like shopping, banking, and communication. However, the complication comes from our inability to set boundaries. We can choose to turn off notifications and designate tech-free times. The problem is not technology itself, but rather our relationship with it.\n\nAdditionally, many technological advances have solved complex problems in healthcare, education, and environmental protection. These innovations have genuinely made life simpler and better for millions of people. Therefore, I conclude that technology's impact depends largely on how we manage it.",
+      "wordCount": 125,
+      "score": "High",
+      "strengths": [
+        "Clear opinion stated immediately",
+        "Acknowledges both student perspectives",
+        "Provides specific examples",
+        "Well-organized with clear transitions",
+        "Exceeds 100-word minimum",
+        "Strong conclusion"
+      ]
+    },
+    {
+      "promptId": 2,
+      "response": "I agree with the first student that universities should require courses outside students' majors, but for slightly different reasons. While developing well-rounded individuals is important, I believe the main benefit is discovering unexpected interests and career paths.\n\nMany students choose their major without fully understanding all available options. Required courses in different fields expose them to subjects they might never have considered. For instance, an engineering student might discover a passion for psychology, leading to a career in human-computer interaction.\n\nFurthermore, interdisciplinary knowledge is increasingly valuable in today's job market. Employers seek candidates who can bridge different fields and bring diverse perspectives to problem-solving. Therefore, I strongly support requiring courses outside one's major.",
+      "wordCount": 120,
+      "score": "High",
+      "strengths": [
+        "Takes a clear position",
+        "Differs from both students while acknowledging them",
+        "Concrete example provided",
+        "Logical flow and organization",
+        "Meets word count requirement",
+        "Addresses real-world applications"
+      ]
+    }
+  ]
+}

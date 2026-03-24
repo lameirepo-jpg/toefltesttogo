@@ -1,0 +1,25 @@
+{
+  "prompts": [
+    {
+      "id": 1,
+      "professorQuestion": "Some people believe that technology has made our lives more complicated rather than simpler. What is your opinion on this matter? Use specific examples to support your view.",
+      "student1Response": "I think technology has definitely made things simpler. We can now communicate instantly with people around the world and access information in seconds. For example, online banking saves us trips to the bank.",
+      "student2Response": "I disagree. While technology offers convenience, it has created new problems like information overload and constant connectivity that can be stressful. We're always expected to be available and respond immediately.",
+      "source": "toeflresources.com"
+    },
+    {
+      "id": 2,
+      "professorQuestion": "Do you think universities should require all students to take courses outside their major field of study? Why or why not?",
+      "student1Response": "Yes, I believe students should take courses outside their major. It helps develop well-rounded individuals and exposes them to different perspectives. This broader education is valuable in today's interconnected world.",
+      "student2Response": "I don't think it should be required. Students should focus on their chosen field to develop deep expertise. Taking unrelated courses wastes time and money that could be better spent on their major.",
+      "source": "toeflresources.com"
+    },
+    {
+      "id": 3,
+      "professorQuestion": "Some educators argue that group projects are more beneficial than individual assignments. What is your perspective on this issue?",
+      "student1Response": "Group projects are definitely more beneficial because they teach collaboration skills that are essential in the workplace. Students learn to communicate, compromise, and work as a team.",
+      "student2Response": "I prefer individual assignments because they allow students to work at their own pace and demonstrate their personal understanding. In group projects, some students do all the work while others contribute little.",
+      "source": "toeflresources.com"
+    }
+  ]
+}

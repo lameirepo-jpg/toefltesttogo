@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOEFL Writing - Review Mode</title>
+    <link rel="stylesheet" href="css/review-mode.css">
+</head>
+<body>
+    <div class="review-container">
+        <header class="review-header">
+            <h1>Test Review & Results</h1>
+            <button class="btn-outline" onclick="goHome()">Back to Home</button>
+        </header>
+
+        <main class="review-content">
+            <!-- Overall Score Summary -->
+            <section id="scoreSummary" class="score-summary">
+                <h2>Your Performance</h2>
+                <div class="score-cards">
+                    <div class="score-card">
+                        <h3>Task 1: Build a Sentence</h3>
+                        <div class="score-display">
+                            <span id="task1Score" class="score-number">-</span>
+                            <span class="score-total">/ 10</span>
+                        </div>
+                        <p class="score-percentage" id="task1Percentage">-%</p>
+                    </div>
+                    <div class="score-card">
+                        <h3>Task 2: Email</h3>
+                        <div class="completion-status" id="task2Status">
+                            <span class="status-badge">Completed</span>
+                        </div>
+                    </div>
+                    <div class="score-card">
+                        <h3>Task 3: Discussion</h3>
+                        <div class="completion-status" id="task3Status">
+                            <span class="status-badge">Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Task 1 Review: Build a Sentence -->
+            <section id="task1Review" class="task-review">
+                <h2>Task 1: Build a Sentence - Detailed Review</h2>
+                <div id="sentenceReviews" class="sentence-reviews">
+                    <!-- Dynamically populated -->
+                </div>
+            </section>
+
+            <!-- Task 2 Review: Email -->
+            <section id="task2Review" class="task-review">
+                <h2>Task 2: Email - Your Response</h2>
+                
+                <div class="response-display">
+                    <div class="metadata">
+                        <span><strong>Style:</strong> <span id="emailStyleUsed">-</span></span>
+                        <span><strong>Word Count:</strong> <span id="emailWordCountReview">-</span></span>
+                    </div>
+                    
+                    <div class="prompt-reminder">
+                        <h3>Original Prompt:</h3>
+                        <p id="emailPromptReview"></p>
+                        <ul id="emailBulletsReview"></ul>
+                    </div>
+
+                    <div class="your-response">
+                        <h3>Your Email:</h3>
+                        <div id="emailResponseDisplay" class="response-text"></div>
+                    </div>
+                </div>
+
+                <div class="evaluation-checklist">
+                    <h3>Self-Evaluation Checklist:</h3>
+                    <div class="checklist">
+                        <label>
+                            <input type="checkbox" id="check-greeting">
+                            <span>Appropriate greeting for the chosen style</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="check-bullets">
+                            <span>All bullet points addressed</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="check-style">
+                            <span>Consistent formal/informal language</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="check-closing">
+                            <span>Appropriate closing</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="check-grammar">
+                            <span>Clear and grammatically correct</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="sample-response">
+                    <h3>Sample High-Scoring Response:</h3>
+                    <div id="emailSampleDisplay" class="sample-text"></div>
+                    <div class="sample-notes">
+                        <h4>Why this works:</h4>
+                        <ul id="emailSampleNotes"></ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Task 3 Review: Academic Discussion -->
+            <section id="task3Review" class="task-review">
+                <h2>Task 3: Academic Discussion - Your Response</h2>
+                
+                <div class="response-display">
+                    <div class="metadata">
+                        <span><strong>Word Count:</strong> <span id="discussionWordCountReview">-</span></span>
+                        <span id="wordCountStatus" class="status-indicator"></span>
+                    </div>
+                    
+                    <div class="prompt-reminder">
+                        <h3>Professor's Question:</h3>
+                        <div id="professorQuestionReview" class="prompt-text"></div>
+                    </div>
+
+                    <div class="your-response">
+                        <h3>Your Response:</h3>
+                        <div id="discussionResponseDisplay" class="response-text"></div>
+                    </div>
+                </div>
+
+                <div class="evaluation-checklist">
+                    <h3>Self-Evaluation Checklist:</h3>
+                    <div class="checklist">
+                        <label>
+                            <input type="checkbox" id="check-wordcount">
+                            <span>Meets 100+ word requirement</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="check-opinion">
+                            <span>Clear opinion stated</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="check-different">
+                            <span>Different perspective from both students</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="check-examples">
+                            <span>Specific examples or details provided</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="check-coherent">
+                            <span>Well-organized and coherent</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="sample-response">
+                    <h3>Sample High-Scoring Response:</h3>
+                    <div id="discussionSampleDisplay" class="sample-text"></div>
+                    <div class="sample-notes">
+                        <h4>Why this works:</h4>
+                        <ul id="discussionSampleNotes"></ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tips and Resources -->
+            <section class="tips-section">
+                <h2>Tips for Improvement</h2>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h3>📝 Email Writing</h3>
+                        <ul>
+                            <li>Match your tone to the style (formal/informal)</li>
+                            <li>Avoid contractions in formal emails</li>
+                            <li>Use appropriate greetings and closings</li>
+                            <li>Address all bullet points clearly</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <h3>💬 Academic Discussion</h3>
+                        <ul>
+                            <li>State your opinion clearly in the first sentence</li>
+                            <li>Provide specific examples to support your view</li>
+                            <li>Acknowledge but differ from other students</li>
+                            <li>Aim for 120-150 words for a complete response</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <h3>⏱️ Time Management</h3>
+                        <ul>
+                            <li>Email: Spend 1 min planning, 5 min writing, 1 min reviewing</li>
+                            <li>Discussion: Spend 2 min planning, 7 min writing, 1 min reviewing</li>
+                            <li>Practice typing to improve speed</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn-primary" onclick="practiceAgain()">Practice Again</button>
+                <button class="btn-secondary" onclick="exportResults()">Export Results</button>
+                <button class="btn-outline" onclick="goHome()">Back to Home</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/storage.js"></script>
+    <script src="js/review-mode.js"></script>
+</body>
+</html>

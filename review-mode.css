@@ -1,0 +1,501 @@
+/* Review Mode CSS - Rich Feedback Interface */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --secondary-color: #64748b;
+    --success-color: #10b981;
+    --warning-color: #f59e0b;
+    --danger-color: #ef4444;
+    --bg-color: #f8fafc;
+    --card-bg: #ffffff;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --border-color: #e2e8f0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+/* Review Container */
+.review-container {
+    min-height: 100vh;
+}
+
+/* Header */
+.review-header {
+    background: white;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.review-header h1 {
+    font-size: 1.75rem;
+    color: var(--primary-color);
+}
+
+/* Review Content */
+.review-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Score Summary */
+.score-summary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    margin-bottom: 3rem;
+}
+
+.score-summary h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.score-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.score-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    color: var(--text-primary);
+}
+
+.score-card h3 {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: var(--text-secondary);
+}
+
+.score-display {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 0.25rem;
+}
+
+.score-number {
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.score-total {
+    font-size: 1.5rem;
+    color: var(--text-secondary);
+}
+
+.score-percentage {
+    margin-top: 0.5rem;
+    font-size: 1.25rem;
+    color: var(--success-color);
+    font-weight: 600;
+}
+
+.completion-status {
+    padding: 1rem 0;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: var(--success-color);
+    color: white;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+/* Task Review Sections */
+.task-review {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.task-review h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--border-color);
+}
+
+/* Sentence Reviews */
+.sentence-reviews {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sentence-review-item {
+    padding: 1rem;
+    border-radius: 8px;
+    border: 2px solid var(--border-color);
+}
+
+.sentence-review-item.correct {
+    background: #f0fdf4;
+    border-color: var(--success-color);
+}
+
+.sentence-review-item.incorrect {
+    background: #fef2f2;
+    border-color: var(--danger-color);
+}
+
+.sentence-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.sentence-number {
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.result-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.result-badge.correct {
+    background: var(--success-color);
+    color: white;
+}
+
+.result-badge.incorrect {
+    background: var(--danger-color);
+    color: white;
+}
+
+.your-answer,
+.correct-answer {
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    background: white;
+    border-radius: 6px;
+}
+
+.your-answer strong,
+.correct-answer strong {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+/* Response Display */
+.response-display {
+    margin-bottom: 2rem;
+}
+
+.metadata {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: var(--bg-color);
+    border-radius: 8px;
+}
+
+.metadata span {
+    color: var(--text-secondary);
+}
+
+.metadata strong {
+    color: var(--text-primary);
+}
+
+.prompt-reminder {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: #eff6ff;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 6px;
+}
+
+.prompt-reminder h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+}
+
+.prompt-text {
+    color: var(--text-primary);
+    line-height: 1.8;
+}
+
+.your-response {
+    margin-bottom: 1.5rem;
+}
+
+.your-response h3 {
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.response-text {
+    padding: 1.5rem;
+    background: var(--bg-color);
+    border-radius: 8px;
+    border: 2px solid var(--border-color);
+    white-space: pre-wrap;
+    line-height: 1.8;
+}
+
+.status-indicator {
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.status-indicator.met {
+    background: var(--success-color);
+    color: white;
+}
+
+.status-indicator.not-met {
+    background: var(--warning-color);
+    color: white;
+}
+
+/* Evaluation Checklist */
+.evaluation-checklist {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: var(--bg-color);
+    border-radius: 8px;
+}
+
+.evaluation-checklist h3 {
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.checklist label {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.checklist label:hover {
+    background: #f1f5f9;
+}
+
+.checklist input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-right: 0.75rem;
+    cursor: pointer;
+}
+
+.checklist span {
+    color: var(--text-primary);
+}
+
+/* Sample Response */
+.sample-response {
+    padding: 1.5rem;
+    background: #fefce8;
+    border-radius: 8px;
+    border: 2px solid var(--warning-color);
+}
+
+.sample-response h3 {
+    color: var(--warning-color);
+    margin-bottom: 1rem;
+}
+
+.sample-text {
+    padding: 1.5rem;
+    background: white;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    white-space: pre-wrap;
+    line-height: 1.8;
+}
+
+.sample-notes h4 {
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
+}
+
+.sample-notes ul {
+    padding-left: 1.5rem;
+}
+
+.sample-notes li {
+    margin-bottom: 0.5rem;
+    color: var(--text-secondary);
+}
+
+/* Tips Section */
+.tips-section {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.tips-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.tip-card {
+    padding: 1.5rem;
+    background: var(--bg-color);
+    border-radius: 8px;
+    border: 2px solid var(--border-color);
+}
+
+.tip-card h3 {
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.tip-card ul {
+    padding-left: 1.5rem;
+}
+
+.tip-card li {
+    margin-bottom: 0.5rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-outline {
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--primary-hover);
+}
+
+.btn-secondary {
+    background: var(--secondary-color);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #475569;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+.btn-outline:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .review-content {
+        padding: 1rem;
+    }
+
+    .score-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .metadata {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .btn-primary,
+    .btn-secondary,
+    .btn-outline {
+        width: 100%;
+    }
+
+    .review-header {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+}

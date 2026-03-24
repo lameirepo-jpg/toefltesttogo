@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOEFL Writing - Test Mode</title>
+    <link rel="stylesheet" href="css/test-mode.css">
+</head>
+<body>
+    <div class="test-container">
+        <!-- Header with Timer -->
+        <header class="test-header">
+            <div class="header-left">
+                <h1>TOEFL Writing Test</h1>
+                <span id="taskTitle">Task 1: Build a Sentence</span>
+            </div>
+            <div class="header-right">
+                <div id="timer" class="timer">
+                    <span class="timer-label">Time:</span>
+                    <span id="timeDisplay">--:--</span>
+                </div>
+                <div id="progress" class="progress-indicator">
+                    <span id="progressText">Question 1 of 10</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Task 1: Build a Sentence -->
+        <div id="task1" class="task-content" style="display: none;">
+            <div class="instructions">
+                <h2>Build a Sentence</h2>
+                <p>Drag and drop the words below to form a correct sentence.</p>
+            </div>
+            
+            <div class="sentence-builder">
+                <div id="sentencePrompt" class="sentence-prompt"></div>
+                
+                <div id="dropZone" class="drop-zone">
+                    <div class="drop-placeholder">Drag words here to build your sentence</div>
+                </div>
+                
+                <div id="wordBank" class="word-bank">
+                    <!-- Words will be dynamically added here -->
+                </div>
+            </div>
+
+            <div class="navigation-buttons">
+                <button id="clearBtn" class="btn-secondary">Clear</button>
+                <button id="nextBtn" class="btn-primary">Next</button>
+            </div>
+        </div>
+
+        <!-- Task 2: Write an Email -->
+        <div id="task2" class="task-content" style="display: none;">
+            <div class="instructions">
+                <h2>Write an Email</h2>
+                <p>You have 7 minutes to write an email based on the following information:</p>
+            </div>
+
+            <div class="email-task">
+                <div class="prompt-section">
+                    <div class="prompt-box">
+                        <h3>Purpose:</h3>
+                        <p id="emailPurpose"></p>
+                    </div>
+                    
+                    <div class="prompt-box">
+                        <h3>Include the following points:</h3>
+                        <ul id="emailBullets"></ul>
+                    </div>
+                    
+                    <div class="style-selector">
+                        <h3>Choose your writing style:</h3>
+                        <div class="style-options">
+                            <label>
+                                <input type="radio" name="emailStyle" value="informal" checked>
+                                <span>Informal</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="emailStyle" value="semi-formal">
+                                <span>Semi-formal</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="emailStyle" value="formal">
+                                <span>Formal</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="writing-area">
+                    <div class="editor-header">
+                        <span>Your Email:</span>
+                        <span id="emailWordCount" class="word-count">Words: 0</span>
+                    </div>
+                    <textarea id="emailEditor" class="text-editor" placeholder="Start writing your email here..."></textarea>
+                </div>
+            </div>
+
+            <div class="navigation-buttons">
+                <button id="submitEmailBtn" class="btn-primary">Submit Email</button>
+            </div>
+        </div>
+
+        <!-- Task 3: Academic Discussion -->
+        <div id="task3" class="task-content" style="display: none;">
+            <div class="instructions">
+                <h2>Write for an Academic Discussion</h2>
+                <p>You have 10 minutes to write a response. Minimum 100 words required.</p>
+            </div>
+
+            <div class="discussion-task">
+                <div class="prompt-section">
+                    <div class="discussion-prompt">
+                        <h3>Professor's Question:</h3>
+                        <div id="professorQuestion" class="prompt-box"></div>
+                    </div>
+
+                    <div class="student-responses">
+                        <div class="student-response">
+                            <h4>Student 1:</h4>
+                            <div id="student1Response" class="prompt-box"></div>
+                        </div>
+                        <div class="student-response">
+                            <h4>Student 2:</h4>
+                            <div id="student2Response" class="prompt-box"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="writing-area">
+                    <div class="editor-header">
+                        <span>Your Response:</span>
+                        <span id="discussionWordCount" class="word-count">Words: 0 / 100 minimum</span>
+                    </div>
+                    <textarea id="discussionEditor" class="text-editor" placeholder="Write your response here..."></textarea>
+                </div>
+            </div>
+
+            <div class="navigation-buttons">
+                <button id="submitDiscussionBtn" class="btn-primary">Submit Response</button>
+            </div>
+        </div>
+
+        <!-- Loading Screen -->
+        <div id="loadingScreen" class="loading-screen">
+            <div class="spinner"></div>
+            <p>Loading test...</p>
+        </div>
+    </div>
+
+    <script src="js/timer.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/test-mode.js"></script>
+</body>
+</html>

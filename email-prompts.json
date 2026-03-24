@@ -1,0 +1,34 @@
+{
+  "prompts": [
+    {
+      "id": 1,
+      "purpose": "Request information about campus housing",
+      "bulletPoints": [
+        "Ask about availability for the upcoming semester",
+        "Inquire about monthly costs and payment options",
+        "Request information about the application deadline"
+      ],
+      "source": "toeflresources.com"
+    },
+    {
+      "id": 2,
+      "purpose": "Respond to a job interview invitation",
+      "bulletPoints": [
+        "Confirm your availability for the proposed date and time",
+        "Ask about the interview format (in-person or online)",
+        "Request information about parking or virtual meeting link"
+      ],
+      "source": "toeflresources.com"
+    },
+    {
+      "id": 3,
+      "purpose": "Complain about a defective product you purchased",
+      "bulletPoints": [
+        "Describe the problem with the product",
+        "Explain when and where you bought it",
+        "Request a refund or replacement"
+      ],
+      "source": "toeflresources.com"
+    }
+  ]
+}
